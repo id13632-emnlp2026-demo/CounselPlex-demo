@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CounselPlex — listening demo</title>
+<style>
+  :root {
+    --bg:#fafafa; --panel:#fff; --ink:#1a1a1a; --muted:#666;
+    --accent:#2c5b95; --border:#e5e5e5;
+  }
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--ink);margin:0;line-height:1.55}
+  header{padding:48px 24px 32px;max-width:880px;margin:0 auto;border-bottom:1px solid var(--border)}
+  header h1{margin:0 0 8px;font-size:32px;letter-spacing:-0.5px}
+  header p{margin:0;color:var(--muted);font-size:15px;max-width:640px}
+  main{max-width:880px;margin:0 auto;padding:24px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:10px;
+        padding:24px;margin:18px 0;box-shadow:0 1px 2px rgba(0,0,0,0.04)}
+  .meta{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);
+        margin-bottom:14px;align-items:center}
+  .meta .pill{padding:3px 10px;border:1px solid var(--border);border-radius:999px;
+              background:#f5f5f5;color:var(--ink)}
+  .meta .pill.stressor{background:#fef3c7;border-color:#fde68a;color:#92400e}
+  h2{font-size:17px;margin:0 0 14px;font-weight:600}
+  .ctx{background:#f7f8fa;border-left:3px solid #cbd5e1;border-radius:4px;
+       padding:12px 14px;margin:8px 0;font-size:14.5px}
+  .ctx .turn{margin:4px 0}
+  .ctx .role{font-weight:600;color:#374151;display:inline-block;width:78px}
+  .ctx .role.seek{color:#7c3aed}
+  .ctx .role.sup{color:#0369a1}
+  .resp-label{font-size:13px;color:var(--accent);font-weight:600;
+              margin:16px 0 6px;text-transform:uppercase;letter-spacing:0.5px}
+  audio{width:100%;margin:6px 0 8px}
+  .transcript{font-size:14px;color:#374151;background:#fafbfc;border:1px dashed var(--border);
+              border-radius:4px;padding:10px 12px;margin-top:8px;font-style:italic}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 12px 48px}
+  .anon{padding:6px 10px;background:#eef2ff;border:1px solid #c7d2fe;border-radius:6px;
+        font-size:12px;color:#3730a3;display:inline-block;margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="anon">Anonymous demo for paper review</div>
+  <h1>CounselPlex — listening demo</h1>
+  <p>End-to-end full-duplex spoken counseling responses from CounselPlex. Each card shows a few prior turns of conversation, the seeker's most recent message, and our model's response (audio + transcript). Stressors are drawn from ESConv and ESCoT.</p>
+</header>
+
+<main id="cards">
+  <!-- cards rendered by JS -->
+</main>
+
+<footer>
+  CounselPlex · spoken full-duplex counseling with CoT reasoning · paper anonymous review demo
+</footer>
+
+<script>
+fetch('manifest.json').then(r => r.json()).then(manifest => {
+  const main = document.getElementById('cards');
+  for (const s of manifest) {
+    const card = document.createElement('section');
+    card.className = 'card';
+    card.innerHTML = `
+      <div class="meta">
+        <span class="pill stressor">${s.stressor}</span>
+        <span class="pill">${s.source}</span>
+        <span class="pill">turn ${s.turn_id}</span>
+        <span style="color:#9ca3af;font-family:monospace">${s.conv_id}</span>
+      </div>
+      <h2>Conversation context</h2>
+      <div class="ctx">
+        ${s.context.map(u =>
+          `<div class="turn"><span class="role ${u.speaker === 'seeker' ? 'seek' : 'sup'}">${u.speaker === 'seeker' ? 'Seeker' : 'Supporter'}:</span> ${u.text}</div>`
+        ).join('')}
+      </div>
+      <div class="resp-label">CounselPlex response</div>
+      <audio controls preload="metadata" src="${s.audio}"></audio>
+      <div class="transcript">"${s.response_transcript}"</div>
+    `;
+    main.appendChild(card);
+  }
+}).catch(e => {
+  document.getElementById('cards').innerHTML =
+    '<p style="color:#dc2626">Failed to load manifest.json: ' + e + '</p>';
+});
+</script>
+
+</body>
+</html>

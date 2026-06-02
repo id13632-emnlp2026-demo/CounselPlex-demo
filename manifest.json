@@ -1,0 +1,250 @@
+[
+  {
+    "sid": "S03",
+    "conv_id": "escot_test_301",
+    "turn_id": 4,
+    "source": "ESCoT",
+    "stressor": "medical field career uncertainty",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "I just graduated from college and am unsure of what career path to take."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Can you tell me more about your interests and experience?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "I am really interested in pursuing a career in the medical field, but I am not sure what specific job I would excel at."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Have you considered taking a internship in a hospital or research lab to gain experience and learn what you might like?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "No, I haven’t."
+      }
+    ],
+    "response_transcript": "How about talking to your professors and guidance counselors during your senior year to discuss your interest in medicine and see if they can help you find a mentor or an internship that you might be interested in?",
+    "audio": "audio/S03.wav"
+  },
+  {
+    "sid": "S04",
+    "conv_id": "escot_test_1298",
+    "turn_id": 5,
+    "source": "ESCoT",
+    "stressor": "loss",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "I'm still struggling with my loss, it's been really difficult to manage my emotions."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Can you tell me more about what's been helping your emotional well-being?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "Yes, I just don't know how to move on from this."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Have you been considering talking to a therapist or counselor for support?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "No, I haven't. Can you tell me more about that?"
+      }
+    ],
+    "response_transcript": "For some people, talking to a therapist can be really helpful because they have a training in terms of how to help people work through things. They could be good source of support for you as you decide how to proceed.",
+    "audio": "audio/S04.wav"
+  },
+  {
+    "sid": "S05",
+    "conv_id": "escot_test_1326",
+    "turn_id": 5,
+    "source": "ESCoT",
+    "stressor": "friend abusive relationship",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "Hey, thanks for asking. I've been worried about a close friend who I suspect might be in an abusive relationship, and I'm not sure how to support them or intervene."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Can you tell me more about your suspicions?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "Well, my friend has seems really isolated lately and is always afraid to speak up or express themselves around their partner. I've also noticed that they have a lot of bruises and marks that they try to hide."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Have you talked to your friend about this, or do you think that could make the situation worse?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "Yeah, I really do. They mean a lot to me."
+      }
+    ],
+    "response_transcript": "It' a hard position to be in. I've been in this situation before and it makes me feel helpless sometimes. How does that make you feel?",
+    "audio": "audio/S05.wav"
+  },
+  {
+    "sid": "S06",
+    "conv_id": "escot_test_607",
+    "turn_id": 6,
+    "source": "ESCoT",
+    "stressor": "husband cancer death",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "I'm really struggling. I recently lost my husband to cancer and I just can't seem to move on."
+      },
+      {
+        "speaker": "supporter",
+        "text": "I'm so sorry."
+      },
+      {
+        "speaker": "seeker",
+        "text": "I feel so lost and alone. I just don't know how to keep going without him."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Have you talked to anyone else about this? I read a group of people who have lost husbands to cancer, and it beens helpful for them."
+      },
+      {
+        "speaker": "seeker",
+        "text": "Not really. I don't know if that's something I'm comfortable with."
+      }
+    ],
+    "response_transcript": "That may be why your life has been like a black hole for these negative emotions. But having an outlet like a group to talk to could help you feel less alone.",
+    "audio": "audio/S06.wav"
+  },
+  {
+    "sid": "S10",
+    "conv_id": "escot_test_1554",
+    "turn_id": 3,
+    "source": "ESCoT",
+    "stressor": "career relocation decision",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "Yes, I am thinking about making a career shift or moving to a new location, but I'm feeling overwhelmed and unsure about what to do."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Hello, thank you for reaching out to me. It sounds like you're considering a major life change and I’m here to support you however I can."
+      },
+      {
+        "speaker": "seeker",
+        "text": "Yes, I've been feeling anxious and stressed out."
+      }
+    ],
+    "response_transcript": "I can understand that you must be feeling really stressed about the decision you need to make about your life path. It seems like you want to make a different choice but you don' know where to start.",
+    "audio": "audio/S10.wav"
+  },
+  {
+    "sid": "S14",
+    "conv_id": "esconv_766",
+    "turn_id": 9,
+    "source": "ESConv",
+    "stressor": "job search conflict",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "I am having problems because I need money and the only jobs I can find are outside of the hours I need to work and I'm having anxiety"
+      },
+      {
+        "speaker": "supporter",
+        "text": "I am sorry to hear that. Have you seen a career counselor? They may be able to give you advice and help you find a job that will have better hours for you to work."
+      },
+      {
+        "speaker": "seeker",
+        "text": "Yes, I called a staffing agency and they matched me with a job but I will still be coming home late So I am trying to put in applications elsewhere as wlel Well*"
+      },
+      {
+        "speaker": "supporter",
+        "text": "Let me ask you this, do you have any special skills or backgrounds that would make you good for a job?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "I am walking"
+      }
+    ],
+    "response_transcript": "Could you try looking in local newspapers for jobs that might interest you?",
+    "audio": "audio/S14.wav"
+  },
+  {
+    "sid": "S18",
+    "conv_id": "escot_test_510",
+    "turn_id": 6,
+    "source": "ESCoT",
+    "stressor": "post-graduation job search",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "Sure, I recently graduated from college and I'm having a hard time finding a job in my field. It's causing me a lot of financial stress and uncertainty about my future."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Can you tell me more about what you've been doing to find a job?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "Yeah, I've been applying to a lot of jobs online and attending virtual networking events but haven't had any luck."
+      },
+      {
+        "speaker": "supporter",
+        "text": "It sounds like you' feeling pretty down about your job search. Have you considered reaching out to your college's HR department for help?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "I haven't thought about that, but I can give it a shot."
+      }
+    ],
+    "response_transcript": "I looked for jobs online, but I also had a couple of informational interviews as well.",
+    "audio": "audio/S18.wav"
+  },
+  {
+    "sid": "S20",
+    "conv_id": "escot_test_1406",
+    "turn_id": 7,
+    "source": "ESCoT",
+    "stressor": "divorce property separation",
+    "context": [
+      {
+        "speaker": "seeker",
+        "text": "I'm navigating a complicated legal situation and have no idea what to do next. It's all getting too much for me to handle."
+      },
+      {
+        "speaker": "supporter",
+        "text": "It's clear that you’re under a lot of stress. Can you tell me more about the situation?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "I'm going through a divorce, and there are a lot of assets and property that need to be divided up."
+      },
+      {
+        "speaker": "supporter",
+        "text": "Have you spoken with your attorney about how to proceed?"
+      },
+      {
+        "speaker": "seeker",
+        "text": "To be honest, I'm not. I feel like I'm drowning in paperwork and legal jargon. I don't know what to do or where to turn."
+      },
+      {
+        "speaker": "supporter",
+        "text": "That sounds super stressful, but I’m here to help you work through this."
+      },
+      {
+        "speaker": "seeker",
+        "text": "You're spot on. I feel like I'm in over my head."
+      }
+    ],
+    "response_transcript": "Would you be comfortable with me helping you find an attorney who can help you with divvying those assets up? There are plenty of good ones out there!",
+    "audio": "audio/S20.wav"
+  }
+]
