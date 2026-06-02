@@ -30,11 +30,7 @@
   .ctx .role{font-weight:600;color:#374151;display:inline-block;width:78px}
   .ctx .role.seek{color:#7c3aed}
   .ctx .role.sup{color:#0369a1}
-  .resp-label{font-size:13px;color:var(--accent);font-weight:600;
-              margin:16px 0 6px;text-transform:uppercase;letter-spacing:0.5px}
-  audio{width:100%;margin:6px 0 8px}
-  .transcript{font-size:14px;color:#374151;background:#fafbfc;border:1px dashed var(--border);
-              border-radius:4px;padding:10px 12px;margin-top:8px;font-style:italic}
+  audio{width:100%;margin:14px 0 4px}
   footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 12px 48px}
   .anon{padding:6px 10px;background:#eef2ff;border:1px solid #c7d2fe;border-radius:6px;
         font-size:12px;color:#3730a3;display:inline-block;margin-bottom:8px}
@@ -69,15 +65,14 @@ fetch('manifest.json').then(r => r.json()).then(manifest => {
         <span class="pill">turn ${s.turn_id}</span>
         <span style="color:#9ca3af;font-family:monospace">${s.conv_id}</span>
       </div>
-      <h2>Conversation context</h2>
+      <h2>Transcription</h2>
       <div class="ctx">
         ${s.context.map(u =>
           `<div class="turn"><span class="role ${u.speaker === 'seeker' ? 'seek' : 'sup'}">${u.speaker === 'seeker' ? 'Seeker' : 'Supporter'}:</span> ${u.text}</div>`
         ).join('')}
+        <div class="turn"><span class="role sup">Supporter:</span> ${s.response_transcript}</div>
       </div>
-      <div class="resp-label">CounselPlex response</div>
       <audio controls preload="metadata" src="${s.audio}"></audio>
-      <div class="transcript">"${s.response_transcript}"</div>
     `;
     main.appendChild(card);
   }
